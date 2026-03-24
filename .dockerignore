@@ -1,0 +1,28 @@
+# Backend
+taskapp_backend/.venv/
+taskapp_backend/__pycache__/
+taskapp_backend/*.pyc
+taskapp_backend/.pytest_cache/
+taskapp_backend/.coverage
+taskapp_backend/htmlcov/
+taskapp_backend/.env
+taskapp_backend/.env.local
+taskapp_backend/instance/
+
+# Frontend
+taskapp_frontend/node_modules/
+taskapp_frontend/dist/
+taskapp_frontend/.env
+taskapp_frontend/.env.local
+taskapp_frontend/.vscode/
+taskapp_frontend/.git/
+
+# General
+.git/
+.gitignore
+.github/
+.DS_Store
+.env
+.env.local
+README.md
+node_modules/
